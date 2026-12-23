@@ -1,8 +1,10 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=438FF1&vCenter=true&multiline=true&width=450&height=75&lines=Kevin+Chang;Engineer.+Builder.+Tinkerer.)](https://git.io/typing-svg)
 
-- I'm a software engineer interested in fun puzzles and problems
+- I'm a software engineer in FinTech
 
-- Mainly working with parallel and concurrent programming, and building on distributed systems
+- Previously in the blockchain space, now in energy trading
+
+- Mainly working on pipelines, parallel and concurrent systems
 
 - You can reach me at **kevinchangjk@gmail.com**
 
